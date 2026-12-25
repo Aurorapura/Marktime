@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Marktime / 光影水印 — adaptive-icon foreground
+  Copyright (c) 2026 The Project Contributors. MIT License.
+  108 x 108dp viewport. All ink is inside the 66dp-diameter safe circle
+  (mark outer radius 32.5dp from centre 54,54). Background layer is #121110.
+  ring:  M54,24 A30,30 0 1,0 54,84 A30,30 0 1,0 54,24 Z
+  iris:  six-blade hexagon r=12 + 12dp tangential blade extensions, stroke 4, round caps
+  light: r=4.5 solid dot, accent #E4572E
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M54,24 A30,30 0 1,0 54,84 A30,30 0 1,0 54,24 Z"
+        android:fillColor="#00000000"
+        android:strokeColor="#F5F2EB"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M66,54 L60,64.392 L48,64.392 L42,54 L48,43.608 L60,43.608 Z M66,54 L72,43.608 M60,64.392 L72,64.392 M48,64.392 L54,74.784 M42,54 L36,64.392 M48,43.608 L36,43.608 M60,43.608 L54,33.216"
+        android:fillColor="#00000000"
+        android:strokeColor="#F5F2EB"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M54,49.5 A4.5,4.5 0 1,0 54,58.5 A4.5,4.5 0 1,0 54,49.5 Z"
+        android:fillColor="#E4572E"
+        android:strokeWidth="0" />
+</vector>

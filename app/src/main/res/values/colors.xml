@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="marktime_background">#121110</color>
+    <color name="marktime_surface">#141417</color>
+    <color name="marktime_accent">#F2C777</color>
+    <color name="ic_launcher_background">#121110</color>
+</resources>

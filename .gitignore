@@ -1,0 +1,34 @@
+# Gradle / build outputs
+.gradle/
+.kotlin/
+build/
+*/build/
+**/build/
+*.iml
+.idea/
+captures/
+
+# Local machine configuration — never commit
+local.properties
+
+# Release signing — never commit
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+.env
+
+# NDK / profiling
+.externalNativeBuild/
+.cxx/
+*.hprof
+
+# Packaged artifacts
+*.apk
+*.aab
+
+# Logs and OS metadata
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,16 @@
+original.cube
+solar_01_dawn.cube
+solar_02_sunrise.cube
+solar_03_late_morning.cube
+solar_04_noon.cube
+solar_05_golden.cube
+solar_06_horizon.cube
+solar_07_dusk.cube
+solar_08_moon.cube
+cream_warm.cube
+film_olympus.cube
+forest_mist.cube
+neon_dusk.cube
+doc_crisp.cube
+clarity_mono.cube
+slate_pro.cube
