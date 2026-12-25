@@ -137,7 +137,7 @@ fun LicensesScreen(
             MarktimeDivider(Modifier.padding(horizontal = 20.dp))
             Spacer(Modifier.height(14.dp))
             Column(Modifier.padding(horizontal = 20.dp)) {
-                Text("时痕 Marktime 0.1.0", style = PanelTitle, color = c.onSurfaceVariant)
+                Text("时痕 Marktime 1.0.0", style = PanelTitle, color = c.onSurfaceVariant)
                 Spacer(Modifier.height(4.dp))
                 Text(
                     "com.marktime · Copyright (c) 2026 The Project Contributors · MIT",

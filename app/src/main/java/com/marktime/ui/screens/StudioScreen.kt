@@ -171,7 +171,7 @@ fun StudioScreen(
         StudioSettingRow(
             title = "时痕 Marktime",
             subtitle = "给每一帧留下时间印记",
-            trailing = "0.1.0 · MIT",
+            trailing = "1.0.0 · MIT",
             onClick = onOpenLicenses,
             modifier = Modifier.padding(horizontal = 20.dp),
         )
