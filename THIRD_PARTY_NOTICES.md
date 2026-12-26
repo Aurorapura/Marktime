@@ -58,6 +58,13 @@ Eclipse Public License 1.0 文本：<https://www.eclipse.org/legal/epl-v10.html>
 
 启动图标为 Marktime 项目原创素材，随项目代码以 MIT License 授权，不含第三方图形库资源。
 
-## 示例截图素材
+## 演示取景与摄影素材
 
-`docs/screenshots/` 用于展示 Marktime 的真实运行界面截图（由维护者在首次发布前以真机画面补齐）。截图仅展示应用界面，不包含用户个人数据；若截图内出现第三方照片素材，将另行标注来源与授权。App 内 16 款 `.cube` LUT 均为原创 CC0（8 款太阳高度系列 + 8 款原有系列；其中“原色直出”为第 9 个主预设，其余 7 款原有 look 为保留资源）。
+Marktime App 本体**不包含商业字体或第三方商业 LUT**：16 个内置 `.cube` 均为本项目原创（CC0 1.0 / MIT），字体仅在运行时引用设备系统字体。README 与宣传演示中出现的海湾夕阳等摄影样片来自 Unsplash，依 [Unsplash License](https://unsplash.com/license) 使用：可免费商用、可修改，无需强制署名。这些摄影素材仅用于演示与文档，不随 APK 分发。
+
+| 用途 | 摄影样片 | 来源 URL | 授权 |
+| --- | --- | --- | --- |
+| 演示主场景（README 截图 / 宣传背景） | 海湾夕阳 | <https://images.unsplash.com/photo-1439405326854-014607f694d7> | [Unsplash License](https://unsplash.com/license) |
+| 备选场景 | 森林雾气 | <https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05> | [Unsplash License](https://unsplash.com/license) |
+
+`docs/screenshots/` 展示 Marktime 的真实运行界面截图，仅包含应用界面与上述演示照片素材，不包含用户个人数据。App 内 16 款 `.cube` LUT 均为原创 CC0（8 款太阳高度系列 + 8 款原有系列；其中“原色直出”为第 9 个主预设，其余 7 款原有 look 为保留资源）。

@@ -93,11 +93,11 @@
 
 ## 📷 界面实拍
 
-> 以下为 v1.0.0 实拍截图位置（`docs/screenshots/`），将在首次发布前由真机画面补齐。
+> 以下为 Marktime v1.0.0 实拍截图（`docs/screenshots/`）。
 
-| 实时取景 | 八阶太阳高度 | 水印编辑器 | 批量重出 |
+| 实时取景 | 八阶太阳高度 | 水印编辑器 | 水印模板库 |
 | :---: | :---: | :---: | :---: |
-| <img src="docs/screenshots/01-viewfinder.jpg" width="240" alt="实时取景界面"> | <img src="docs/screenshots/02-filter-solar.jpg" width="240" alt="八阶太阳高度滤镜"> | <img src="docs/screenshots/03-watermark-editor.jpg" width="240" alt="水印编辑器"> | <img src="docs/screenshots/04-batch.jpg" width="240" alt="批量重出界面"> |
+| <img src="docs/screenshots/01-viewfinder.jpg" width="240" alt="实时取景界面"> | <img src="docs/screenshots/02-filter-solar.jpg" width="240" alt="八阶太阳高度滤镜"> | <img src="docs/screenshots/03-watermark-editor.jpg" width="240" alt="水印编辑器"> | <img src="docs/screenshots/04-batch.jpg" width="240" alt="水印模板库（9 款内置模板）"> |
 
 ## 🧱 技术栈
 
@@ -192,6 +192,12 @@ Manifest 实际声明的权限如下（如实披露，包括网络权限）：
 ## 🤝 支持与赞助
 
 时痕以 MIT 完全开源：没有会员墙、内购或付费滤镜包，核心功能在本地完整可用。如果你喜欢它，欢迎 Star、分享给朋友，或通过 Issue / PR 一起改进。项目未来仅接受 GitHub Sponsors / 爱发电等**自愿赞助**，不改变 MIT 许可与本地功能的完整性。
+
+## 📝 演示素材与隐私说明
+
+- README 截图与宣传演示中的海湾夕阳等摄影样片来自 Unsplash（[Unsplash License](https://unsplash.com/license)：可免费商用、修改，无需强制署名），来源与授权明细见 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)；App 本体不包含商业字体或第三方商业 LUT。
+- 内置 16 款 3D LUT 全部为本项目原创开源（CC0 1.0 / MIT）。
+- 时痕不创建账号，不接入广告或统计 SDK；取景、LUT 调色、水印绘制、批量渲染等所有照片处理均在本地完成。
 
 ---
 
